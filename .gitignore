@@ -24,3 +24,6 @@ heart_disease_empty.ipynb
 # Sensitive information
 .env
 .env.*
+
+# Raw research dataset
+data/processed.cleveland.data
