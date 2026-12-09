@@ -1,0 +1,26 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# macOS system files
+.DS_Store
+
+# IDE settings
+.vscode/
+
+# Anaconda project files
+anaconda_projects/
+
+# Empty notebook backup
+heart_disease_empty.ipynb
+
+# Sensitive information
+.env
+.env.*
