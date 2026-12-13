@@ -190,6 +190,8 @@ The developed machine learning models are not clinically validated diagnostic to
 
 **Bibek K C**
 
-Independent Research Project
+B.S. in Computer Science — Texas State University  
+Minor in Applied Mathematics
 
-Research interests: Artificial Intelligence, Machine Learning, Healthcare Technology, and Biomedical Data Analysis.
+Research Interests: Artificial Intelligence, Machine Learning,
+Computer Vision, Healthcare Technology, and Biomedical Data Analysis.
