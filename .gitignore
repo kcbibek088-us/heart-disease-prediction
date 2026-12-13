@@ -27,3 +27,9 @@ heart_disease_empty.ipynb
 
 # Raw research dataset
 data/processed.cleveland.data
+
+# Generated machine learning models
+models/*.joblib
+
+# Private research notes
+research_journal/
